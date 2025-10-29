@@ -3,7 +3,7 @@ import controles from "./todo.controles";
 
 const router = Router();
 
-router.get("/get", controles.getAllData);
+router.get("/get-all", controles.getAllData);
 router.post("/post", controles.postAllData);
 
 export default router;
